@@ -1,12 +1,12 @@
-# Demo Automio · Estruagua
+# Demo · Compras y seguimiento de proveedores · Estruagua
 
-Demo de seguimiento de proveedores preparada por Automio para Estruagua.
+Demo estática (sin backend) de un panel de compras para un fabricante de maquinaria de tratamiento de aguas (rejas, tamices, desarenadores) que trabaja por obra (EDAR) con fechas de montaje.
 
-Todos los datos que aparecen (pedidos, proveedores, fechas, correos y cifras) son ficticios y solo sirven para ver la idea. La demo no está conectada a ningún sistema real de la empresa.
+- Confirmaciones de proveedor en una sola bandeja (correo, PDF, WhatsApp), repartidas entre dos personas de compras.
+- Comparación automática de lo confirmado frente a lo pedido (cantidades y fechas), con revisión humana.
+- Pedidos colgados de cada obra y su fecha de montaje; lo que pone en riesgo un montaje sale primero.
+- Expedición de pedidos sin confirmar y puntualidad por proveedor.
 
-## Ver la demo
+Todos los datos son ficticios. Nada se envía solo: los borradores los revisa y envía la persona de compras.
 
-Abrir `index.html` en cualquier navegador, o visitar:
-https://routinizewellness.github.io/automio-estruagua-demo/
-
-— Automio · noviembre de 2026
+Publicado con GitHub Pages en `routinizewellness.github.io/automio-estruagua-demo/`.
