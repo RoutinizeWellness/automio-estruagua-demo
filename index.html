@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="demo-build" content="v5">
+<meta name="demo-build" content="v6">
 <title>Compras y seguimiento · Estruagua</title>
 <style>*{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#f7f7f5;--panel:#fff;--ink:#16181d;--mut:#8a8f98;--line:#ebebe8;--acc:#e4572e;--accsoft:#fdf0eb;--ok:#1a9e6b;--oksoft:#e7f6f0;--warn:#c98a04;--warnsoft:#fdf6e3;--bad:#d6433b;--badsoft:#fdecea;--inf:#3b6fd4;--infsoft:#edf3fd;--rad:14px}
@@ -148,6 +148,53 @@ tbody tr:hover{background:#f7f8fa}
 .drawer{border-left:0}
 @media(min-width:721px){.drawer{border-radius:18px 0 0 18px}}
 @media(max-width:720px){.chips{margin:12px 14px 4px}}
+
+/* v6 flat ERP */
+:root{--bg:#f3f3f1;--rad:3px;--line:#dcdcd7;--panel:#fff}
+body{font-size:13px;line-height:1.4;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.side{width:200px;box-shadow:none;border-right:1px solid var(--line);background:#fff}
+.main{margin-left:200px}
+.side .brand{padding:12px 14px;border-bottom:1px solid var(--line)}
+.side .brand span{border-radius:2px;background:#eee;color:#666;font-weight:600}
+.side .foot{border-top:1px solid var(--line)}
+.nav{padding:8px 0}
+.nav .lbl{padding:6px 14px;letter-spacing:.6px;font-size:10px}
+.nav button{border-radius:0;padding:7px 14px;font-size:13px;margin:0;border-left:3px solid transparent}
+.nav button svg{display:none}
+.nav button.on{background:#eef2f1;color:#111;border-left-color:var(--acc);font-weight:600}
+.nav button .bdg{border-radius:2px;background:transparent;border:1px solid var(--line);padding:0 5px}
+.top{padding:12px 20px 8px;border-bottom:1px solid var(--line);background:#fff;align-items:center}
+.top h1{font-size:16px;font-weight:600;letter-spacing:0}
+.top .sub{font-size:12px}
+.top .who .av{border-radius:2px;background:#444;width:26px;height:26px}
+.wrap{padding:14px 20px;max-width:none}
+.note{border:1px solid #e3d9a8;background:#fbf7e4;color:#6b5f26;border-radius:2px;padding:6px 10px;margin-bottom:12px;font-size:12px}
+.kpis{display:flex;gap:0;margin-bottom:14px;background:#fff;border:1px solid var(--line);border-radius:2px;flex-wrap:wrap}
+.kpi,.kpi.bad,.kpi.warn,.kpi.ok{flex:1;min-width:150px;box-shadow:none;border:0;border-right:1px solid var(--line);border-radius:0;padding:8px 14px;background:transparent;display:block}
+.kpi:last-child{border-right:0}
+.kpi .ic,.kpi .d{display:none}
+.kpi .n,.kpi.bad .n,.kpi.warn .n,.kpi.ok .n{font-size:20px;font-weight:600;display:inline;margin-right:8px;line-height:1.2}
+.kpi.bad .n{color:var(--bad)}
+.kpi .l{display:inline;font-size:12px;color:#555}
+.card{border:1px solid var(--line);box-shadow:none;border-radius:2px;margin-bottom:14px}
+.card>h2{font-size:12.5px;font-weight:600;padding:8px 12px;border-bottom:1px solid var(--line);background:#f8f8f6}
+th{background:#f3f3f0;font-size:11px;font-weight:600;color:#555;padding:6px 12px;text-transform:none;letter-spacing:0;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:6px 12px;font-size:12.5px;border-bottom:1px solid #ececE8;vertical-align:top}
+tbody tr:nth-child(even){background:#fbfbf9}
+tbody tr:hover{background:#eef2f1}
+td .pill,.pill{border-radius:2px;padding:1px 6px;font-size:11px;font-weight:600;border:1px solid transparent;background:transparent}
+.pill.ok{color:var(--ok);border-color:#b7dccb}.pill.bad{color:var(--bad);border-color:#ebbab6}.pill.warn{color:var(--warn);border-color:#e4d09b}.pill.info,.pill.inf{color:var(--inf);border-color:#bccdf0}
+.chips{background:transparent;border-radius:0;padding:0;margin:0 0 10px;border-bottom:1px solid var(--line);display:flex;gap:0}
+.chip{border-radius:0;padding:6px 14px;border-bottom:2px solid transparent;margin-bottom:-1px;font-weight:500}
+.chip.on{background:transparent;box-shadow:none;border-bottom-color:var(--acc);color:#111;font-weight:600}
+.btn{border-radius:2px;background:var(--acc);padding:4px 10px;font-size:12px;font-weight:500}
+.btn.ghost{background:#fff;border:1px solid #bdbdb6;color:#222}
+.bar{height:4px;border-radius:0}.bar i{border-radius:0}
+.scrim{backdrop-filter:none;background:rgba(0,0,0,.25)}
+.drawer{border-radius:0!important;box-shadow:none;border-left:1px solid #999}
+.mail{border:1px solid var(--line);background:#fff;border-radius:2px}
+.toast{border-radius:2px;box-shadow:none}
+@media(max-width:720px){.main{margin-left:0}.top{padding:10px 12px}.wrap{padding:10px 12px}.kpi{min-width:50%;border-bottom:1px solid var(--line)}.tabbar{border-top:1px solid var(--line)}.tabbar button.on{color:var(--acc)}}
 </style>
 </head>
 <body>
